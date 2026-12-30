@@ -1767,7 +1767,7 @@ function evHeroBlock(e){
   return `<section class="ev-hero block"><div class="ev-block-txt"><h2>${esc(e.title)}</h2>${e.subtitle ? `<p>${esc(e.subtitle)}</p>` : ''}</div></section>`;
 }
 function evHero(e){
-  return `<section class="ev-hero img"><img src="${esc(e.heroImage || 'event.png')}" alt="${esc(e.title + (e.subtitle ? '　' + e.subtitle : ''))}" onerror="evHeroFail(this)"></section>`;
+  return `<section class="ev-hero img"><img src="${esc(e.heroImage || e.id + '.png')}" alt="${esc(e.title + (e.subtitle ? '　' + e.subtitle : ''))}" onerror="evHeroFail(this)"></section>`;
 }
 function evHeroFail(img){
   const w = img.closest('.ev-hero'), e = EV.state && EV.state.event;
